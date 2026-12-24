@@ -1,6 +1,12 @@
 # Julia Voice Assistant
 
+<div align="center">
+
 <img src="screenshot-2026-12-24_17-14-17.png" width="85%">
+
+</div>
+
+---
 
 Julia is a local-first Python voice and keyboard assistant for Linux/Omarchy and also includes basic macOS and Windows command handling. It can control applications and the desktop, run confirmed shell commands, dictate text, manage simple notes and timers, report weather/status, and optionally answer questions through a local Ollama model.
 
